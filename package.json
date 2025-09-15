@@ -1,0 +1,30 @@
+{
+  "name": "automation-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:enhanced": "npx playwright test korika-enhanced.spec.ts",
+    "test:performance": "npx playwright test performance.spec.ts",
+    "test:original": "npx playwright test korika.spec.ts",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:mobile": "npx playwright test --project=mobile-chrome --project=mobile-safari",
+    "test:ci": "npx playwright test --reporter=junit",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://korikachat.korika.id",
+    "install-browsers": "npx playwright install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.4.0"
+  }
+}
